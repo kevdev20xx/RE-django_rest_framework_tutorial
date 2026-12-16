@@ -57,7 +57,7 @@ from snippets.serializers import SnippetSerializer
 
 
 @api_view(["GET", "POST"])
-def snippet_list(request):
+def snippet_list(request, format=None):
     """
     List all code snippets, or createa a new snippet.
     """
